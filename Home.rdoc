@@ -115,8 +115,7 @@ More is the calls to customer service means more problem is faced by the custome
 
 Used Stratified Random Sampling (R caret package) to divide the data in relative proportions of true and false in the target variable of training and test set.
  
-== Using training data set, develop classification models using at least 3 classification techniques: 
-== Naive Bayes’ Classifier, Anyone decision tree classifier, SVM classifier
+== Using training data set, develop classification models using at least 3 classification techniques.Naive Bayes’ Classifier, Anyone decision tree classifier, SVM classifier
 
 Naive Bayes’ Classifier:
 Used Naive Bayes Classifier of e1071 package:
