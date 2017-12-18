@@ -3,71 +3,91 @@ Welcome to the Customer-Churn-Prediction wiki!
 Review the predictor variables and guess what their roles in customer churn. 
 
 •	Account length  (number of months active user):
+
 This basically shows the period in which the user was active and thus plays a very important in churn rate.
 
 •	Area code  (area code of customer):
+
 The area code decides the location of the customer and thus the facilities available. It does not affect much of the churn rate.
 
 •	International plan (local/international call):
+
 This is one of the facilities available to the customer and thus the uniform distribution of this data shows the proper use of this facility.
 
 •	Voice mail plan (voice mail or normal):
+
 Similar to the international plan.
 
 •	Number voicemail messages (number of voice-mail messages):
+
 The number of voice mail messages shows that user is active hence less churn rate.
 
 •	Total day minutes (total minutes of day calls):
+
 The number of time user spent in calls shows again that he/she is active thus less churn rate.
 
 •	Total day calls (total number of day calls):
+
 The number of calls is inversely proportional to churn rate.
 
 •	Total day charge (total charge of day calls):
+
 It actually depends on the service of the company that is the ratio of number/minutes of calls to the charge of calls.
 
 •	Total evening minutes(total minutes of evening calls) :
+
 The number of time user spent in calls shows again that he/she is active thus less churn rate.
 
 •	Total evening calls (total number of evening calls) :
+
 The number of calls is inversely proportional to churn rate.
 
 •	Total evening charge (total charge of evening calls):
+
 It actually depends on the service of the company that is the ratio of number/minutes of calls to the charge of calls.
 
 •	Total night minutes (total minutes of night calls):
+
 The number of time user spent in calls shows again that he/she is active thus less churn rate.
 
 •	Total night calls (total number of night calls) :
+
 The number of calls is inversely proportional to churn rate.
 
 •	Total night charge (total charge of night calls):
+
 It actually depends on the service of the company that is the ratio of number/minutes of calls to the charge of calls.
 
 •	Total international minutes (total minutes of international calls) :
+
 The number of time user spent in calls shows again that he/she is active thus less churn rate.
 
 •	Total international calls (total number of international calls) :
+
 The number of calls is inversely proportional to churn rate.
 
 •	Total international charge (total charge of international calls) :
+
 It actually depends on the service of the company that is the ratio of number/minutes of calls to the charge of calls.
 
 •	Number customer service calls (number of calls to customer service):
+
 More is the calls to customer service means more problem is faced by the customer hence more churn rate.
 
 Creating Derived Variables-
+
 •	Total calls= Total day calls + Total evening calls + Total night calls.
 •	Total minutes= Total day minutes + Total evening minutes + Total night minutes.
 •	Total charge= Total day charge + Total evening charge + Total night charge.
 
 
 Total Variables-
+
 •	Account length  
 •	International plan
 •	Voicemail plan
 •	Number voicemail messages
-•	Total calls
+•	Total Calls
 •	Total minutes
 •	Total charge
 •	Total international minutes
@@ -76,6 +96,7 @@ Total Variables-
 •	Number customer service calls
 
 Divide the data into training and test set.
+
 Used Stratified Random Sampling (R caret package) to divide the data in relative proportions of true and false in the target variable of training and test set.
  
 Using training data set, develop classification models using at least 3 classification techniques: 
@@ -91,11 +112,16 @@ SVM Classifier:
 Used SVM Classifier of e1071 package:
  
 Construct confusion matrices using test data set for each model. 
-Compute a) Accuracy b) Precision c) Recall for each model.  
+Compute-
+ a) Accuracy b) Precision c) Recall for each model.  
  
 Try to improve classification accuracy by choosing the right set of predictor variables and model parameters and choose the best model.
+
 In the context of classifier, ROC plot is a useful tool to study the behavior of a classifier or comparing two or more classifiers
-A model that is strictly better than other, would have a larger value of AUC than the other
+A model that is strictly better than other, would have a larger value of AUC than the other.
+
 Comparing the AUC of three different models:
-AUC(decision tree) > AUC(SVM) > AUC(Naïve Bayes’ )
+
+AUC (decision tree) > AUC (SVM) > AUC (Naïve Bayes’ )
+
 Therefore Decision tree model works best for this particular training and test data.
