@@ -1,6 +1,8 @@
 Welcome to the Customer-Churn-Prediction wiki!
 
-Review the predictor variables and guess what their roles in customer churn. 
+= Customer-Churn-Prediction
+
+== Review the predictor variables and guess what their roles in customer churn. 
 
 •	Account length  (number of months active user):
 
@@ -77,30 +79,44 @@ More is the calls to customer service means more problem is faced by the custome
 Creating Derived Variables-
 
 •	Total calls= Total day calls + Total evening calls + Total night calls.
+
 •	Total minutes= Total day minutes + Total evening minutes + Total night minutes.
+
 •	Total charge= Total day charge + Total evening charge + Total night charge.
+
 
 
 Total Variables-
 
 •	Account length  
+
 •	International plan
+
 •	Voicemail plan
+
 •	Number voicemail messages
+
 •	Total Calls
+
 •	Total minutes
+
 •	Total charge
+
 •	Total international minutes
+
 •	Total international calls
+
 •	Total international charge
+
 •	Number customer service calls
 
-Divide the data into training and test set.
+
+== Divide the data into training and test set.
 
 Used Stratified Random Sampling (R caret package) to divide the data in relative proportions of true and false in the target variable of training and test set.
  
-Using training data set, develop classification models using at least 3 classification techniques: 
-Naive Bayes’ Classifier, Anyone decision tree classifier, SVM classifier
+== Using training data set, develop classification models using at least 3 classification techniques: 
+== Naive Bayes’ Classifier, Anyone decision tree classifier, SVM classifier
 
 Naive Bayes’ Classifier:
 Used Naive Bayes Classifier of e1071 package:
@@ -111,13 +127,14 @@ Used tree classifier of tree package:
 SVM Classifier:
 Used SVM Classifier of e1071 package:
  
-Construct confusion matrices using test data set for each model. 
+== Construct confusion matrices using test data set for each model. 
 Compute-
  a) Accuracy b) Precision c) Recall for each model.  
  
-Try to improve classification accuracy by choosing the right set of predictor variables and model parameters and choose the best model.
+== Try to improve classification accuracy by choosing the right set of predictor variables and model parameters and choose the best model.
 
-In the context of classifier, ROC plot is a useful tool to study the behavior of a classifier or comparing two or more classifiers
+In the context of classifier, ROC plot is a useful tool to study the behavior of a classifier or comparing two or more classifiers.
+
 A model that is strictly better than other, would have a larger value of AUC than the other.
 
 Comparing the AUC of three different models:
